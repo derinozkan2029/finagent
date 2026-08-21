@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+filings/
+company_tickers.json
+chunks_with_embeddings.json
+*.csv
